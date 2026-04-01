@@ -1,0 +1,66 @@
+# ==========================================
+# 1. 深度学习模型权重 (LLM/VLM/Diffusion)
+# ==========================================
+*.pth
+*.pt
+*.ckpt
+*.bin
+*.safetensors
+*.onnx
+*.engine
+# 忽略可能存放下载的预训练模型 (如 Qwen2.5-VL) 或微调后模型的目录
+models/
+checkpoints/
+weights/
+ReCogDrive-2B-RL/
+ReCogDrive-VLM-2B/
+
+# ==========================================
+# 2. 自动驾驶数据集与地图 (NAVSIM / Bench2Drive)
+# ==========================================
+*.pkl
+*.h5
+*.lmdb
+*.bag
+*.pcd
+*.jsonl
+# 忽略存放海量数据的目录
+data/
+dataset/
+datasets/
+navsim_workspace/
+maps/
+download/
+
+# ==========================================
+# 3. 训练日志与可视化实验结果
+# ==========================================
+logs/
+exp/
+runs/
+wandb/
+tensorboard/
+*.log
+*.mp4
+*.avi
+*.png
+*.jpg
+# 评测输出或缓存文件
+outputs/
+results/
+eval_results/
+.cache/
+
+# ==========================================
+# 4. Python 环境与系统缓存
+# ==========================================
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+env/
+venv/
+.conda/
+.jupyter/
+.vscode/
+.idea/
